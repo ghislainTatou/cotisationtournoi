@@ -1,17 +1,17 @@
 :root {
-  --green-900: #123d24;
-  --green-800: #166534;
-  --green-700: #15803d;
-  --green-100: #dcfce7;
-  --green-50: #f0fdf4;
-  --gold: #d6a319;
-  --ink: #17211b;
-  --muted: #66736b;
-  --line: #e2e8e3;
-  --bg: #f5f7f4;
+  --green-900: #1c214f;
+  --green-800: #2936a4;
+  --green-700: #3452dc;
+  --green-100: #dce8fd;
+  --green-50: #f1f5ff;
+  --gold: #86abf3;
+  --ink: #172033;
+  --muted: #667085;
+  --line: #dfe6f5;
+  --bg: #f4f7fc;
   --white: #fff;
   --danger: #b42318;
-  --shadow: 0 12px 34px rgba(18, 61, 36, 0.09);
+  --shadow: 0 12px 34px rgba(28, 33, 79, 0.1);
   --radius: 16px;
 }
 
@@ -187,7 +187,7 @@ a { color: var(--green-700); }
   display: flex;
   gap: 4px;
   padding: 4px;
-  background: #e9eeea;
+  background: #e8ecf6;
   border-radius: 12px;
   margin-bottom: 18px;
   overflow-x: auto;
@@ -257,7 +257,7 @@ th, td {
 }
 
 th {
-  background: #f7f9f7;
+  background: #f6f8fd;
   color: var(--muted);
   font-size: 11px;
   text-transform: uppercase;
@@ -266,7 +266,7 @@ th {
 }
 
 tbody tr:last-child td { border-bottom: 0; }
-tbody tr:hover { background: #fbfdfb; }
+tbody tr:hover { background: #f8faff; }
 
 .name-cell { font-weight: 650; }
 .phone-cell { font-variant-numeric: tabular-nums; color: var(--muted); }
@@ -407,7 +407,7 @@ tbody tr:hover { background: #fbfdfb; }
 .btn-primary { background: var(--green-700); color: white; }
 .btn-primary:hover:not(:disabled) { background: var(--green-800); }
 .btn-ghost { background: white; border-color: var(--line); color: var(--ink); }
-.btn-ghost:hover:not(:disabled) { background: #f7f9f7; }
+.btn-ghost:hover:not(:disabled) { background: #f6f8fd; }
 .btn-danger { background: #fff1f0; color: var(--danger); border-color: #fecaca; }
 .btn-danger:hover:not(:disabled) { background: #ffe0dc; }
 .btn-light { background: rgba(255, 255, 255, 0.14); color: white; border-color: rgba(255, 255, 255, 0.25); }
@@ -563,7 +563,7 @@ textarea { min-height: 110px; resize: vertical; font-family: ui-monospace, SFMon
   border-radius: 8px;
   cursor: pointer;
 }
-.icon-btn:hover { background: #f2f5f3; color: var(--ink); }
+.icon-btn:hover { background: #eef2f9; color: var(--ink); }
 
 .modal-body { display: grid; gap: 16px; padding: 18px 22px; }
 .modal-actions {
